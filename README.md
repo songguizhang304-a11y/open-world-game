@@ -6,7 +6,7 @@
 
 Entered on [make.fun](https://make.fun/bounty/best-open-world-game-20261224-0000).
 
-A single-file open-world mini game. Open `index.html` in any modern browser
+A single-file open-world mini game. Open `game/index.html` in any modern browser
 (desktop or mobile) and play — no build step, no external assets, no network.
 
 ## The game

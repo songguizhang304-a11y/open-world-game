@@ -25,6 +25,34 @@ patch you up with grilled fish. The world runs on a full day/night cycle
 (4 minutes per day) with changing weather — clear skies, breeze, rain and
 mist — and houses light their windows at night.
 
+## Campfire cooking 🔥
+
+Ingredients grow all over the vale — 🍄 mushrooms in the forest, 🫐 berries
+on the grass, 🐟 fish along sandy shores, 🍖 meat in the dry hills. Walk up
+and press E to gather (they regrow after a while); your bag counts show in
+the HUD. Campfires burn in the village and at five wild spots (orange dots
+on the minimap) — press E beside one to cook:
+
+| Dish | Ingredients | Effect |
+| --- | --- | --- |
+| 🍢 Roasted Mushroom | 🍄🍄 | +30 HP |
+| 🥧 Berry Pie | 🫐🫐🍄 | +45 HP, swift feet 60s |
+| 🍱 Grilled Fish | 🐟🫐 | +60 HP, stronger sword 60s |
+| 🍲 Hearty Stew | 🍖🍄🫐 | +90 HP, lantern glow 90s |
+
+Dishes keep in your bag: press **B** to open it, or keys **1–4** to eat on
+the spot. The cooking panel calls out exactly which ingredients you're short.
+
+## Mochi the fox cub 🦊
+
+A fox cub waits near the village. Bring any ingredient (she loves berries),
+walk up and press E to befriend her — she'll follow you everywhere. Feed her
+ingredients or share a cooked dish from the bag to raise her fullness and
+bond; she never dies, but a hungry Mochi just flops down sleepy. As bond
+grows she helps out: at **30💛** she fetches nearby crystals and
+ingredients, at **50💛** she glows at night to light your way, and at
+**70💛** she bites slimes when you swing your sword.
+
 ## Controls
 
 | Action | Desktop | Mobile |
@@ -32,7 +60,9 @@ mist — and houses light their windows at night.
 | Move | WASD / arrow keys | Virtual joystick |
 | Sword swing | Mouse click (aims at cursor) or Space | ATK button |
 | Dash | Shift | DASH button |
-| Talk / interact | E | TALK button |
+| Talk / gather / cook / befriend | E | TALK button |
+| Bag (eat, feed Mochi) | B | BAG button |
+| Eat dish 1–4 | 1–4 keys | BAG button → Eat |
 
 A gold arrow at the screen edge points to your current quest target, and the
 minimap (bottom-right) shows terrain, crystals, the village, the shrine and
